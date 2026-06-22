@@ -1,0 +1,21 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Database Lokal ChromaDB
+chroma_db/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit 
+.streamlit/
+
+repomix-output.xml
+.vscode/
