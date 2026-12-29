@@ -1,15 +1,15 @@
-langchain==0.2.16
-langchain-google-genai==1.0.10
-langchain-community==0.2.16
-langchain-core==0.2.38
-langgraph==0.1.4
-chromadb
-pypdf==4.3.1
-streamlit==1.38.0
-python-dotenv==1.0.1
-requests==2.32.3
-tiktoken==0.7.0
-sentence-transformers==3.0.1
+langchain==1.4.7
+langchain-core==1.7.0
+langchain-google-genai==4.4.2
+langchain-text-splitters>=1.0,<2
+langgraph==1.2.17
+chromadb==1.5.9
+onnxruntime>=1.20
+tokenizers>=0.20,<1
+huggingface_hub>=0.30
+numpy>=1.26
 rank_bm25==0.2.2
-# CrossEncoder reranker (sudah termasuk di sentence-transformers, eksplisit untuk kejelasan)
-# cross-encoder/ms-marco-MiniLM-L-6-v2 didownload otomatis saat pertama run
+pypdf==7.4.2
+streamlit==1.69.0
+python-dotenv>=1.2.4
+requests>=2.32.3

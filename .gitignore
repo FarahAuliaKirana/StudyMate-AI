@@ -15,7 +15,7 @@ __pycache__/
 *$py.class
 
 # Streamlit 
-.streamlit/
+.streamlit/secrets.toml
 
 repomix-output.xml
 .vscode/

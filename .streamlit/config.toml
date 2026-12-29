@@ -1,0 +1,16 @@
+[server]
+maxUploadSize = 10
+fileWatcherType = "none"
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#667eea"
+backgroundColor = "#0f0f1a"
+secondaryBackgroundColor = "#1e1e2e"
