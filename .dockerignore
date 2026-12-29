@@ -1,0 +1,8 @@
+*
+!app.py
+!agent.py
+!quota.py
+!requirements.txt
+!tools/*.py
+!contoh/modul-sensor-dan-pid.pdf
+!.streamlit/config.toml
